@@ -1,0 +1,198 @@
+  POFFY ADVENTURE
+
+Ispirato ai platform vecchio stile, Poffy Adventure racconta la storia di un draghetto dolce e coccoloso, che un giorno ha quasi fatto esplodere il mondo. Tra isole da esplorare, gare di skate al limite della follia e scontri in arene piene di nemici improbabili, il giovane drago dovrà scegliere se convivere con il suo più grande errore o rimanere saldo nelle sue convinzioni.
+
+Un videogame, che in realtà è anche un audiogame, in grado di restituire il brivido di planare tra alberi e speroni di ghiaccio, verso bossfight all'insegna dell'iniziativa e della prontezza di riflessi. Da lunghi viaggi in barca a tortuose scalate innevate, certo non mancheranno momenti divertenti e bizzarri. Esplora le terre dei dissidenti e riunisci i popoli separati dal giorno in cui Poffy prese la sua difficile decisione!
+
+  INtroduzione
+
+Avviare il gioco con un browser, anche offline, e premere un tasto qualsiasi per iniziare. Poffy Adventure può essere giocato con soltanto l'udito; se non si desidera utilizzare la sintesi vocale, basta premere shift 9, o abbassarne il volume con il tasto 3. Per utilizzatori di NVDA, premere shift 9 con il programma aperto attiva la modalità screen reader: mettere NVDA in modalità focus, con l'opzione "annuncia cambiamenti contenuti dinamici" attiva (NVDA+5). È consigliabile installare l'addon allegato al gioco per una lettura più affidabile. Una volta installato, premere control+shift+9 per attivarlo mentre si gioca, e di nuovo per disattivarlo.
+
+  COMANDI DI GIOCO
+
+I comandi nel gioco si scoprono attraverso i cristalli guida. Si possono rileggere dallo zaino, nel diario, alla voce "guida ai comandi": premendo invio su un comando, puoi cambiarne il tasto. L'ultima voce della guida riporta tutti i tasti come in origine.
+I comandi dei minigiochi e dei boss si trovano nei cristalli guida sparsi nel gioco, prima di ogni sfida.
+Il gioco si può giocare anche con un controller PlayStation o Xbox. Tra parentesi trovi i comandi del controller, con i nomi PlayStation. Su Xbox: croce è A, cerchio è B, quadrato è X, triangolo è Y, L1 è LB, R1 è RB, L2 è LT, R2 è RT. Nei menu e nei cristalli guida croce conferma e cerchio torna indietro. Anche i tasti del controller si possono cambiare dalla guida ai comandi. Premendo share e options insieme si attiva la prova controller: ogni tasto dice il suo nome e cosa fa.
+
+  Movimento
+
+freccia su (analogico sinistro su), cammini avanti.
+freccia giù (analogico sinistro giù), cammini indietro.
+freccia sinistra (analogico sinistro a sinistra), giri verso sinistra.
+freccia destra (analogico sinistro a destra), giri verso destra.
+shift tenuto premuto (L2 tenuto), corri.
+shift più freccia sinistra o destra (L2 più analogico sinistro a sinistra o a destra), ti giri di 90 gradi.
+B (analogico destro giù), ascolti dove ti trovi (la superficie o la piattaforma sotto le zampette).
+0 (options), apri lo zaino.
+9 (croce direzionale su), nome del livello.
+
+  Scansione
+
+gli interagibili vanno dal più vicino al più lontano.
+H (L1 più analogico destro a sinistra), interagibile precedente.
+J (L1 più analogico destro a destra), interagibile successivo.
+shift H (L2 più L1 più analogico destro a sinistra), oggetto da osservare precedente.
+shift J (L2 più L1 più analogico destro a destra), oggetto da osservare successivo.
+I (R1 più croce), amico precedente.
+O (R1 più cerchio), amico successivo.
+G (R3, cioè premi l'analogico destro), ti giri verso l'ultimo bersaglio scansionato, indicando quanto è distante.
+R (L1 più R3), ripete la posizione dell'ultimo bersaglio scansionato, aggiornata su distanza e direzione. R è la versione manuale di G: non ti gira, ma ti dà più informazioni.
+F (cerchio), interagisci.
+C (L1 più cerchio), dialoghi con i personaggi. C serve anche per andare avanti nelle scene e nei dialoghi: quando nessun altro tasto funziona, premi C per proseguire.
+L (L1 più R1 più cerchio), ripete l'ultimo dialogo sentito.
+shift 0 (L2 più options), descrizione del personaggio più vicino.
+shift P (L2 più L1 più R1 più croce), i tuoi cristalli trasparenti.
+
+  Piattaforme
+
+N (L1 più analogico destro giù), piattaforma precedente.
+M (L1 più analogico destro su), piattaforma successiva.
+V (L1 più triangolo), dice se l'ultima piattaforma scansionata è raggiungibile con un salto, una planata o una semiplanata. si riferisce al bordo della piattaforma.
+S (analogico destro su), guardi avanti.
+X (analogico destro a destra), guardi a destra.
+Z (analogico destro a sinistra), guardi a sinistra.
+quando S, X e Z dicono "salto" o "planata", si riferiscono al centro della piattaforma, non al bordo come V.
+virgola (croce direzionale sinistra), checkpoint precedente (nei livelli sentiero).
+punto (croce direzionale destra), checkpoint successivo (nei livelli sentiero), oppure la tua posizione rispetto al centro del livello se non ci sono checkpoint.
+un tic tic basso indica che subito alle tue spalle c'è il bordo della piattaforma, un tic tic alto che il bordo è subito davanti a te.
+
+  Salti e planate
+
+spazio (croce), salto sul posto.
+spazio più freccia su (croce più analogico sinistro su), salto in avanti.
+aggiungi shift per battere le ali.
+tieni premuto shift prima di saltare in avanti per planare lontano.
+lascia shift per interrompere la planata a mezz'aria.
+freccia giù (analogico sinistro giù), scendi più a picco (meglio di no).
+per salti e planate conviene tenere premuto spazio finché non atterri, poi rilasciarlo subito.
+più una piattaforma è alta, meno distanza serve per arrivarci: parti dalle più basse, di solito a 1 metro o meno, e sali su quelle vicine più alte.
+
+  Combattimento
+
+E (quadrato), attacco base.
+shift E (L2 più quadrato), attacco volante ad area.
+T (R2), parata (1 secondo, si potenzia alla forgia).
+Q (L1 più quadrato), nemico più vicino.
+shift Q (L2 più L1 più quadrato), agganci il nemico più vicino.
+shift V (L2 più L1 più triangolo), sganci.
+una volta agganciato, le frecce sinistra e destra ti fanno girare attorno al nemico. con shift giri più veloce, indispensabile con i boss.
+Y (R1 più quadrato), nemico precedente.
+U (R1 più triangolo), nemico successivo.
+W (triangolo), proiettili.
+shift W (L2 più triangolo), proiettile caricato.
+A (L1 più R1 più triangolo), elemento principale (fuoco), quando avrai i proiettili elementali.
+A più frecce (L1 più R1 più triangolo tenuti, più analogico sinistro), scorri gli altri elementi.
+K (L1 più croce), i tuoi punti vita.
+P (L2 più L1 più croce), usi il consumabile attivo.
+
+  Salvataggio
+
+F7 (L2 più share), salva la partita.
+F9 (share), carica la partita.
+E (quadrato), sullo slot scelto, esporti il file di salvataggio (si può importare in qualunque partita di Poffy Adventure).
+
+  Voce e volume
+
+shift 9 (L2 più croce direzionale su), passi alla voce di Windows (o torni allo screen reader).
+control più shift più 9, attiva e disattiva l'addon di NVDA.
+1, voce più lenta.
+2, voce più veloce.
+3, volume voce giù.
+4, volume voce su.
+I comandi 1, 2, 3 e 4 non funzionano con NVDA attivo. I comandi 1 e 2 sono più efficenti con Microsoft Edge che con gli altri browser.
+5, volume gioco giù.
+6, volume gioco su.
+7, volume musica giù.
+8, volume musica su.
+shift 5, volume giù piattaforma di fronte (valore standard: 0.08).
+shift 6, volume su piattaforma di fronte.
+shift 7, volume giù piattaforma di lato (valore standard: 0.05).
+shift 8, volume su piattaforma di lato.
+i comandi da shift 5 a shift 8 funzionano solo dopo aver interagito con "energia alle piante" in Spiaggia Piccola.
+
+  CONSIGLI VARI
+
+-La sezione tutorial nel Buco sotto al sasso è dedicata a chi vuol affrontare il gioco solo con l'udito. Iniziare con calma. Avere pazienza.
+-Dare tempo all'avvio del gioco affinché carichi tutti i suoni prima di caricare una partita. Se no si sovrapppongono le musiche del caricamento con quella attuale e succede un disastro. Consiglio di giocare il gioco online per un miglior audio 3d dei suoni.
+-Iniziare con la scaglia di zaffiro. Fuori dalla casetta, bisogna salire su cespuglio banano, da lì su arancio, da lì su ananasso. Questo pattern funziona per ogni livello. si parte dalle piattaforme più basse e da lì si sale su quelle vicine più alte. Alcune piattaforme musicali, tipo le stelle in spiaggia stellare, non possono essere viste da g. Dare energia alle piante in Spiaggia piccola è utile per alenarsi con i suoni senza l'utilizzo della g, quindi soltanto con r e v.
+-Per saltare e planare, è importante tener premuto il tasto spazio finché non si è sulla nuova piattaforma e poi rilasciare subito. Affidarsi alle scansioni di v per sapere se è possibile raggiungere il bersaglio.
+-Salvare molto spesso in punti strategici, dopo un salto difficile o se si è vicini a un obbiettivo, come una scaglia o una piattaforma brutta e cattiva.
+-Muoversi di qualche passo dopo essere arrivati in una nuova zona prima di utilizzare i tasti di scansione audio come h, j, i, o eccetera. Altrimenti può capitare che vengano individuati gli interagibili della zona precedente.
+-Dare retta ai cristalli guida, ma non troppo. Non si sprecano mai con le spiegazioni!
+-Fare scelte da bravo draghetto. Io vi ho avvisati.
+-Trovare modi per barare. Io l'ho fatto.
+-Avere un calendario a portata di mano. Io ce l'ho.
+-Considerare che forse ci sono più modi per affrontare il gioco. Non vi dico che a un certo punto potreste aver voglia di ricominciare tutto da capo, ma... io ve l'ho detto.
+
+  ELENCO MISSIONI
+
+la prima scaglia perduta — attiva: dall'inizio del gioco, a Spiaggia Piccola. Completa: raccogliendo la scaglia di zaffiro in cima all'ananasso. (quest principale)
+la conchiglia banana — attiva: parlando col granchietto a Spiaggia Grande. Completa: consegnandogli la conchiglia banana.
+il bagnino in pausa eterna — attiva: Plinio il bagnino a Spiaggia Grande. Completa: portandogli il fischietto.
+la conchiglia canterina — attiva: Nino il paguro a Spiaggia Grande. Completa: consegnandogli la conchiglia canterina.
+il ragno sfuggito — attiva: Vael la cacciatrice a Spiaggia Stellare. Completa: consegnando a Vael la prova del ragno. (quest principale)
+la scatola musicale — attiva: gabbiano arrabbiato a Spiaggia Stellare. Completa: consegnando la scatola musicale.
+il guardiano della secca — attiva: Tritri il granchietto a Spiaggia Stellare. Completa: consegnando la chela del guardiano.
+il marinaio bren — attiva: Bren il tricheco a Spiaggia Stellare. Completa: portando le prime tre scaglie ai ruderi della grande barca.
+le stelle cadute — attiva: stella marina a Spiaggia Stellare. Completa: raccogliendo tutte e 5 le stelle entro il tempo.
+la tazzina della nonna — attiva: commesso topolino al Poffy Shop. Completa: portandogli la tazzina suprema.
+lo xilofono del maestro — attiva: Maestro Trillo al Poffy Shop. Completa: riproducendo le melodie allo xilofono.
+il campione di booble fruit — attiva: Bombolo lo sbruffo in Osteria del Gnignu. Completa: finendo tutti i 77 livelli di booble fruit.
+• le ciabatte di groncy — ativa: Groncy in Osteria. completa: portandogli le ciabatte perse nel bosco.
+acchiappa la patatalpa — attiva: Greppo alla Serra. Completa: vincendo il minigioco delle patatalpe a livello medio difficile.
+la caccia di vael — attiva: Vael in osteria a Poffy Fruh Town. Completa: indagando i 3 avvistamenti. Per tre volte. che noia. Si attivano una dopo l'altra in osteria. (quest principale, tutte e tre)
+gigly digerisce — attiva: la lontra Gigly al Deserto. Completa: dandogli un dattero. (quest principale)
+l'oasi secca — attiva: la pozza prosciugata al Deserto. Completa: versando un'anfora d'acqua.
+il tesoro sotto la sabbia — attiva: "mappa" al Deserto. Completa: scavando tutti e 3 i punti indicati sulla mappa.
+la chiamata di fruh — attiva: Vael in osteria. Completa: raggiungendo la pianura e scegliendo al bivio di partire per le terre dei dissidenti. (quest principale)
+la prova di vael — attiva: Vael in pianura. Completa: ripulendo la pianura dagli impazziti. (quest principale)
+le pecore del pastore — attiva: vecchio pastore in pianura. Completa: sistemando i 3 impazziti mansueti senza ucciderli.
+i due sgambetti — attiva: sgambetto in pianura. Completa: vincendo la corsa fino al fratello entro il tempo.
+la sfida dei varani — attiva: Rampa il varano alla Terra dei Dissidenti. Completa: battendo Vampa nella gara della foresta e poi Rampa nella pista della risacca. (quest principale)
+il torneo del ring di sale — attiva: Bombarda la canguro al Ring di Sale. Completa: vincendo i 3 incontri fino a Sandro il Mesto. Sandro mio padre. (quest principale)
+lo scontro con sgarra — attiva: Sgarra la poiana alla Soglia della Terza Terra. Completa: battendo Sgarra sul suo ring. (quest principale)
+la fossa delle orde — attiva: Magnus il banditore all'Arena della Gloria. Completa: ripulendo la fossa e raccogliendo la scaglia d'argento. (quest principale)
+il tiro di sciara — attiva: Sciara la salamandra all'Arena. Completa: vincendo il tiro ai bersagli mobili. (quest principale)
+favilla e brace — attiva: Sciara, dopo il tiro. Completa: vincendo il duello contro favilla e brace. (quest principale)
+gli attrezzi di bronzo — attiva: Bronzo nel Viaggio in barca. Completa: recuperando i 3 attrezzi sul ponte. (quest principale)
+i nodi della sartia — attiva: Vael nel Viaggio in barca. Completa: tagliando i 4 nodi intricati. (quest principale)
+la coffa della vedetta — attiva: Groncy nel Viaggio in barca. Completa: salendo alla coffa e suonando la campana. (quest principale)
+la remata a tempo — attiva: Bren nel Viaggio in barca. Completa: remando a tempo per 7 onde di fila. (quest principale)
+le bottiglie dei dissidenti — attiva: Cozza la pentita nel viaggio in barca, dopo la battaglia. Completa: pescando le 5 bottiglie dal ponte. (quest principale)
+nuova conoscenza — attiva: Fruh in spiaggia piccola. completa: vai in biblioteca. (quest principale)
+i libri dei grandi — attiva: ulla, in biblioteca. Completa: leggendo i 3 riassunti dei libri dei grandi, poi facendo una chiacchierata con l'oste in osteria. (quest principale)
+il diario della nonna — attiva: interagendo con l'armadietto nella Casa della Nonna a Poffy Fruh Town. Completa: forzando il cassetto sigillato. (quest principale)
+il buco nella torre — attiva: l'oste, dopo aver letto i libri. Completa: scendendo nel buco sotto la Torre dell'Orologio. (quest principale)
+fermare ricu — attiva: Rashasaak, dopo la rivelazione su Ricu. Completa: raggiungendo Spiaggia Stellare per il messaggio dal mare. (quest principale)
+pallavento — attiva: grecale, su isola dei venti. Completa: vincendo la partita di pallavento e sbloccando così la forgia dei venti. (quest principale)
+ripristina l'albero sacro — attiva: kasura, su isola dell'albero sacro. Completa: attivando gli altari con il proiettile di energia, sbloccato alla forgia dell'albero sacro. (quest principale)
+la fine di un viaggio — attiva e completa tramite la scena della dottoressa ranocchia (finale normale). (quest principale)
+
+  LE 14 SCAGLIE
+
+1 - scaglia di zaffiro - a Spiaggia Piccola, in cima all'ananasso.
+2 - scaglia d'ametista - a Spiaggia Grande, in cima alla roccia alta.
+3 - scaglia di rubino - a Spiaggia Stellare, in cima alla stella rossa.
+4 - scaglia marina - a Spiaggia Grande, te la regala swampa il delfino in cambio del cristallo azzurro.
+5 - scaglia stellare - a Spiaggia Grande, nascosta in cima alla roccia chi c'è.
+6 - scaglia di rosmarino - nella cassaforte del Poffy Shop.
+7 - scaglia perlacea - sul Monte Innevato, sul nono gradino.
+8 - scaglia smeraldina - in Pianura Verde, in cima alla torretta smeralda.
+9 - scaglia verde fiamma - in Pianura Verde, in cima alla vetta fiammeggiante.
+10 - scaglia di cenere - battendo Vampa nella gara su skate della foresta, alla Terra dei Dissidenti.
+11 - scaglia arcobaleno - finendo una gara contro Vertigo sull'arcobaleno roccioso.
+12 - scaglia salina - al Ring di Sale, in cima alla guglia di salgemma.
+13 - scaglia d'argento - nella Fossa delle Orde, dopo aver sconfitto tutti gli avversari.
+14 - scaglia di cristallo - vincendo il duello tra navicelle contro favilla e brace, al laboratorio di Sciara.
+15 - ...
+
+  RINGRAZIAMENTI
+
+Ringrazio chi ha testato il gioco e mi ha dato suggerimenti, specialmente per le missioni secondarie che io sono troppo pigro per completare. Un ringraziamento speciale a chi ha già finito il gioco. E un grazie alla mia ragazza per la voce carina di Poffy. 
+
+  Dove scaricare il gioco
+
+GitHub di Poffy Adventure 
+https://aesingr.github.io/Poffy-Adventure/
+
+  Buon Gioco!
