@@ -21,7 +21,7 @@ down arrow (left stick down), walk backward.
 left arrow (left stick left), turn left.
 right arrow (left stick right), turn right.
 shift held down (L2 held), run.
-shift plus left or right arrow (L2 plus left stick left or right), turn 45 degrees, even while running.
+shift plus left or right arrow (L2 plus left stick left or right), turn 90 degrees.
 B (right stick down), tells you where you are (the surface or platform under your little paws).
 0 (options), opens the backpack.
 9 (d-pad up), name of the level.

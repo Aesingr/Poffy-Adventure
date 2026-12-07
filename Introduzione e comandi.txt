@@ -21,7 +21,7 @@ freccia giù (analogico sinistro giù), cammini indietro.
 freccia sinistra (analogico sinistro a sinistra), giri verso sinistra.
 freccia destra (analogico sinistro a destra), giri verso destra.
 shift tenuto premuto (L2 tenuto), corri.
-shift più freccia sinistra o destra (L2 più analogico sinistro a sinistra o a destra), ti giri di 45 gradi, anche mentre corri.
+shift più freccia sinistra o destra (L2 più analogico sinistro a sinistra o a destra), ti giri di 90 gradi.
 B (analogico destro giù), ascolti dove ti trovi (la superficie o la piattaforma sotto le zampette).
 0 (options), apri lo zaino.
 9 (croce direzionale su), nome del livello.
