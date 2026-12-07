@@ -7,6 +7,7 @@ A videogame that is actually also an audiogame, able to bring back the thrill of
   INTRODUCTION
 
 Open the game in a browser, even offline, and press any key to start. Poffy Adventure can be played by ear alone; if you don't want to use the screen reader, just press shift 9, or lower its volume with the 3 key. For NVDA users, pressing shift 9 with the program running turns on screen reader mode: put NVDA in focus mode, with the option "report dynamic content changes" turned on (NVDA+5). Installing the add-on that comes with the game is recommended, for more reliable reading. Once installed, press control+shift+9 to turn it on while playing, and again to turn it off.
+The accessibility menu has audio features that help with platforms and enemies.
 
   GAME CONTROLS
 

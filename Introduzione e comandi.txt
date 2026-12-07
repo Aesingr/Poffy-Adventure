@@ -7,6 +7,7 @@ Un videogame, che in realtà è anche un audiogame, in grado di restituire il br
   INtroduzione
 
 Avviare il gioco con un browser, anche offline, e premere un tasto qualsiasi per iniziare. Poffy Adventure può essere giocato con soltanto l'udito; se non si desidera utilizzare la sintesi vocale, basta premere shift 9, o abbassarne il volume con il tasto 3. Per utilizzatori di NVDA, premere shift 9 con il programma aperto attiva la modalità screen reader: mettere NVDA in modalità focus, con l'opzione "annuncia cambiamenti contenuti dinamici" attiva (NVDA+5). È consigliabile installare l'addon allegato al gioco per una lettura più affidabile. Una volta installato, premere control+shift+9 per attivarlo mentre si gioca, e di nuovo per disattivarlo.
+Nel menù accessibilità sono presenti funzioni audio utili per la gestione di piattaforme e nemici.
 
   COMANDI DI GIOCO
 
