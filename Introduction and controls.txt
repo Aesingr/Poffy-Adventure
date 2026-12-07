@@ -21,10 +21,11 @@ down arrow (left stick down), walk backward.
 left arrow (left stick left), turn left.
 right arrow (left stick right), turn right.
 shift held down (L2 held), run.
-shift plus left or right arrow (L2 plus left stick left or right), turn 90 degrees.
+shift plus left or right arrow (L2 plus left stick left or right), turn 45 degrees, even while running.
 B (right stick down), tells you where you are (the surface or platform under your little paws).
 0 (options), opens the backpack.
 9 (d-pad up), name of the level.
+shift L, look how cute Poffy is! (only while standing still)
 
   Scanning
 
@@ -190,9 +191,9 @@ the end of a journey — becomes active and completes through doctor frog's scen
 
 I thank everyone who tested the game and gave me suggestions, especially for the side quests that I'm too lazy to complete. Special thanks to those who have already finished the game. And thanks to my girlfriend for Poffy's cute voice.
 
-  Where to download the game
+  POFFY ARCADE
 
-Poffy Adventure on GitHub
-https://aesingr.github.io/Poffy-Adventure/
+In the arcade you can face each other in several minigames from the game. With f1 you can read the controls of each game. At startup just press any key: the main menu opens, where left and right arrows choose between offline and online and enter confirms. Offline you choose the game with the arrows and play against the CPU. Online you can create a match or join one: whoever creates the match hears the code and can send it to the other players; whoever joins types the code and presses enter. Escape always takes you back, up to the main menu. In dungeons and arena, the skate park, windball, waiter and spudmole challenge, up to 4 players can play in total (one host and three guests). In booble fruit and salt ring, at most 2 can play.
+Some versions of the games are improved compared to those in Poffy Adventure. Windball duel lets you play in real time against another player, the salt ring lets you choose between several characters with their own special moves, and catch the spudmole has a brand new mode!
 
-  Have a good game!
+Have a good game
